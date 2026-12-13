@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">api.anthropic.com</domain>
+        <domain includeSubdomains="true">api.claude.ai</domain>
+        <domain includeSubdomains="true">claude.ai</domain>
+        <domain includeSubdomains="true">portal.anthropic.com</domain>
+        <domain includeSubdomains="true">c--ec9fbafc-cd8e-43eb-8f7f-98dda4ba4287-prod.lovable.cloud</domain>
+    </domain-config>
+
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <debug-overrides>
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </debug-overrides>
+
+    <certificate-pinning>
+        <pin-set expiration="2026-12-31">
+            <pin algorithm="SHA-256">SHA256_PIN_HERE</pin>
+        </pin-set>
+    </certificate-pinning>
+</network-security-config>

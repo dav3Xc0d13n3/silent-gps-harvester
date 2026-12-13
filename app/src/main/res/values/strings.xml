@@ -1,0 +1,366 @@
+<resources>
+    <string name="app_name">Claude Shell</string>
+    <string name="app_name_short">ClaudeShell</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Claude Shell</string>
+    <string name="main_subtitle">Terminal for AI</string>
+    <string name="new_session">New Session</string>
+    <string name="settings">Settings</string>
+    <string name="api_config">API Config</string>
+    <string name="no_sessions">No Sessions</string>
+    <string name="no_sessions_message">Create your first terminal session</string>
+    <string name="create_session">Create Session</string>
+
+    <!-- Terminal -->
+    <string name="terminal_title">Terminal</string>
+    <string name="terminal_hint">Type a command…</string>
+    <string name="terminal_send">Send</string>
+    <string name="terminal_clear">Clear</string>
+    <string name="terminal_resize">Resize</string>
+    <string name="terminal_close">Close</string>
+    <string name="terminal_kill">Kill Process</string>
+    <string name="terminal_new">New Tab</string>
+    <string name="terminal_split">Split</string>
+    <string name="terminal_copy">Copy</string>
+    <string name="terminal_paste">Paste</string>
+    <string name="terminal_select_all">Select All</string>
+    <string name="terminal_find">Find</string>
+    <string name="terminal_preferences">Preferences</string>
+
+    <!-- Sessions -->
+    <string name="session_new">New Session</string>
+    <string name="session_name">Session Name</string>
+    <string name="session_shell">Shell</string>
+    <string name="session_working_dir">Working Directory</string>
+    <string name="session_create">Create</string>
+    <string name="session_edit">Edit</string>
+    <string name="session_delete">Delete</string>
+    <string name="session_activate">Activate</string>
+    <string name="session_deactivate">Deactivate</string>
+    <string name="session_pin">Pin</string>
+    <string name="session_unpin">Unpin</string>
+    <string name="session_duplicate">Duplicate</string>
+    <string name="session_rename">Rename</string>
+    <string name="session_history">History</string>
+    <string name="session_export">Export</string>
+    <string name="session_import">Import</string>
+
+    <!-- API Config -->
+    <string name="api_config_title">API Configuration</string>
+    <string name="api_config_name">Configuration Name</string>
+    <string name="api_config_base_url">Base URL</string>
+    <string name="api_config_api_key">API Key</string>
+    <string name="api_config_model">Model</string>
+    <string name="api_config_active">Active</string>
+    <string name="api_config_add">Add Configuration</string>
+    <string name="api_config_edit">Edit Configuration</string>
+    <string name="api_config_delete">Delete Configuration</string>
+    <string name="api_config_activate">Set as Active</string>
+    <string name="api_config_delete_confirm">Delete this configuration?</string>
+    <string name="api_config_default_name">Default</string>
+    <string name="api_config_placeholder_name">My Config</string>
+    <string name="api_config_placeholder_base_url">https://api.anthropic.com</string>
+    <string name="api_config_placeholder_api_key">sk-ant-…</string>
+    <string name="api_config_placeholder_model">claude-3-opus-20240229</string>
+
+    <!-- Terminal Settings -->
+    <string name="terminal_settings_title">Terminal Settings</string>
+    <string name="terminal_shell">Default Shell</string>
+    <string name="terminal_working_dir">Working Directory</string>
+    <string name="terminal_timeout">Command Timeout</string>
+    <string name="terminal_history_size">History Size</string>
+    <string name="terminal_font_size">Font Size</string>
+    <string name="terminal_font_family">Font Family</string>
+    <string name="terminal_theme">Theme</string>
+    <string name="terminal_cursor_style">Cursor Style</string>
+    <string name="terminal_cursor_blink">Cursor Blink</string>
+    <string name="terminal_scrollback">Scrollback Lines</string>
+    <string name="terminal_bell">Bell Sound</string>
+    <string name="terminal_copy_on_select">Copy on Select</string>
+    <string name="terminal_right_click_paste">Right Click Paste</string>
+
+    <!-- Security -->
+    <string name="security_title">Security</string>
+    <string name="security_biometric">Biometric Authentication</string>
+    <string name="security_auto_lock">Auto-lock Timeout</string>
+    <string name="security_require_auth">Require Auth for Sensitive Actions</string>
+    <string name="security_encryption">Encryption</string>
+    <string name="security_key_rotation">Key Rotation</string>
+    <string name="security_wipe_data">Wipe All Data</string>
+    <string name="security_wipe_confirm">This will delete all data. Continue?</string>
+    <string name="security_biometric_prompt">Authenticate to access sensitive data</string>
+    <string name="security_biometric_subtitle">Use your biometric to unlock</string>
+
+    <!-- API Config -->
+    <string name="api_config_add_dialog_title">Add API Configuration</string>
+    <string name="api_config_edit_dialog_title">Edit API Configuration</string>
+    <string name="api_config_delete_dialog_title">Delete Configuration</string>
+    <string name="api_config_delete_confirm_message">Are you sure you want to delete this configuration?</string>
+    <string name="api_config_name_hint">My Config</string>
+    <string name="api_config_base_url_hint">https://api.anthropic.com</string>
+    <string name="api_config_api_key_hint">sk-ant-…</string>
+    <string name="api_config_model_hint">claude-3-opus-20240229</string>
+    <string name="api_config_save">Save</string>
+    <string name="api_config_cancel">Cancel</string>
+    <string name="api_config_delete_button">Delete</string>
+    <string name="api_config_activate_button">Activate</string>
+
+    <!-- Terminal -->
+    <string name="terminal_prompt">$ </string>
+    <string name="terminal_welcome">Welcome to Claude Shell Terminal</string>
+    <string name="terminal_ready">Ready</string>
+    <string name="terminal_running">Running…</string>
+    <string name="terminal_completed">Completed</string>
+    <string name="terminal_failed">Failed</string>
+    <string name="terminal_timeout_short">Timed Out</string>
+    <string name="terminal_killed">Killed</string>
+    <string name="terminal_error">Error: %s</string>
+    <string name="terminal_command_not_found">Command not found: %s</string>
+    <string name="terminal_permission_denied">Permission denied</string>
+    <string name="terminal_timeout_message">Command timed out after %d seconds</string>
+
+    <!-- Security -->
+    <string name="security_biometric_title">Biometric Authentication</string>
+    <string name="security_biometric_message">Use biometric to unlock sensitive data</string>
+    <string name="security_auto_lock_title">Auto-lock Timeout</string>
+    <string name="security_require_auth_title">Require Auth for Sensitive Actions</string>
+    <string name="security_encryption_title">Encryption</string>
+    <string name="security_key_rotation_title">Key Rotation</string>
+    <string name="security_wipe_data_title">Wipe All Data</string>
+    <string name="security_wipe_confirm_message">This will permanently delete all data. This action cannot be undone.</string>
+    <string name="security_biometric_prompt_title">Authenticate</string>
+    <string name="security_biometric_prompt_subtitle">Use your biometric to unlock</string>
+    <string name="security_biometric_prompt_description">Authenticate to access sensitive data</string>
+
+    <!-- Errors -->
+    <string name="error_generic">An error occurred</string>
+    <string name="error_network">Network error</string>
+    <string name="error_authentication">Authentication failed</string>
+    <string name="error_permission_denied">Permission denied</string>
+    <string name="error_file_not_found">File not found</string>
+    <string name="error_invalid_input">Invalid input</string>
+    <string name="error_timeout">Operation timed out</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="error_retry">Retry</string>
+    <string name="error_dismiss">Dismiss</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="create">Create</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="done">Done</string>
+    <string name="loading">Loading…</string>
+    <string name="please_wait">Please wait…</string>
+    <string name="no_data">No data available</string>
+    <string name="no_results">No results found</string>
+    <string name="search_hint">Search…</string>
+    <string name="select_all">Select All</string>
+    <string name="deselect_all">Deselect All</string>
+    <string name="copy">Copy</string>
+    <string name="paste">Paste</string>
+    <string name="cut">Cut</string>
+    <string name="share">Share</string>
+    <string name="more">More</string>
+    <string name="settings_activity">Settings</string>
+    <string name="help">Help</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+    <string name="build">Build</string>
+    <string name="license">License</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_of_service">Terms of Service</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="send_feedback">Send Feedback</string>
+
+    <!-- Terminal specific -->
+    <string name="terminal_tab_new">New Tab</string>
+    <string name="terminal_tab_close">Close Tab</string>
+    <string name="terminal_tab_rename">Rename Tab</string>
+    <string name="terminal_tab_duplicate">Duplicate Tab</string>
+    <string name="terminal_tab_move_left">Move Left</string>
+    <string name="terminal_tab_move_right">Move Right</string>
+    <string name="terminal_split_horizontal">Split Horizontal</string>
+    <string name="terminal_split_vertical">Split Vertical</string>
+    <string name="terminal_split_close">Close Pane</string>
+    <string name="terminal_pane_focus_next">Focus Next Pane</string>
+    <string name="terminal_pane_focus_prev">Focus Previous Pane</string>
+    <string name="terminal_scroll_up">Scroll Up</string>
+    <string name="terminal_scroll_down">Scroll Down</string>
+    <string name="terminal_scroll_page_up">Page Up</string>
+    <string name="terminal_scroll_page_down">Page Down</string>
+    <string name="terminal_scroll_top">Scroll to Top</string>
+    <string name="terminal_scroll_bottom">Scroll to Bottom</string>
+    <string name="terminal_clear_scrollback">Clear Scrollback</string>
+    <string name="terminal_reset">Reset Terminal</string>
+    <string name="terminal_fullscreen">Fullscreen</string>
+    <string name="terminal_minimize">Minimize</string>
+    <string name="terminal_maximize">Maximize</string>
+
+    <!-- M-Pesa / Payment -->
+    <string name="mpesa_title">M-Pesa Payment</string>
+    <string name="mpesa_phone_hint">Phone Number (e.g., 2547xxxxxxxx)</string>
+    <string name="mpesa_amount_hint">Amount (KES)</string>
+    <string name="mpesa_pay">Pay</string>
+    <string name="mpesa_cancel">Cancel</string>
+    <string name="mpesa_pending">Waiting for payment…</string>
+    <string name="mpesa_success">Payment successful!</string>
+    <string name="mpesa_failed">Payment failed</string>
+    <string name="mpesa_timeout">Payment timed out</string>
+    <string name="mpesa_receipt">M-Pesa Receipt: %s</string>
+
+    <!-- About -->
+    <string name="about_title">About Claude Shell</string>
+    <string name="about_version">Version %s</string>
+    <string name="about_build">Build %s</string>
+    <string name="about_description">A powerful terminal for AI-assisted command execution on Android.</string>
+    <string name="about_licenses">Open Source Licenses</string>
+    <string name="about_privacy">Privacy Policy</string>
+    <string name="about_terms">Terms of Service</string>
+    <string name="about_github">View on GitHub</string>
+    <string name="about_report_issue">Report an Issue</string>
+
+    <!-- Permissions -->
+    <string name="permission_internet_desc">Required for API communication and downloading configs</string>
+    <string name="permission_storage_desc">Required for saving terminal sessions and configs</string>
+    <string name="permission_biometric_desc">Required for secure authentication</string>
+    <string name="permission_network_state_desc">Required to monitor network connectivity</string>
+    <string name="permission_wake_lock_desc">Required to keep terminal sessions alive</string>
+    <string name="permission_foreground_service_desc">Required for background terminal sessions</string>
+    <string name="permission_record_audio_desc">Required for voice commands</string>
+    <string name="permission_location_desc">Required for location-based features</string>
+    <string name="permission_notifications_desc">Required for terminal notifications</string>
+    <string name="permission_install_packages_desc">Required for installing APKs</string>
+    <string name="permission_ignore_battery_optimizations_desc">Required to keep terminal sessions alive</string>
+
+    <!-- Accessibility -->
+    <string name="a11y_terminal_output">Terminal output</string>
+    <string name="a11y_terminal_input">Terminal input</string>
+    <string name="a11y_session_list">Session list</string>
+    <string name="a11y_new_session">New session button</string>
+    <string name="a11y_settings">Settings button</string>
+    <string name="a11y_api_config">API configuration button</string>
+    <string name="a11y_terminal_output_area">Terminal output area</string>
+    <string name="a11y_terminal_input_field">Terminal input field</string>
+    <string name="a11y_send_button">Send button</string>
+    <string name="a11y_clear_button">Clear button</string>
+    <string name="a11y_resize_button">Resize button</string>
+    <string name="a11y_close_button">Close button</string>
+    <string name="a11y_session_item">Session %s</string>
+    <string name="a11y_active_session">Active session</string>
+    <string name="a11y_pinned_session">Pinned session</string>
+    <string name="a11y_config_active">Active configuration</string>
+    <string name="a11y_config_inactive">Inactive configuration</string>
+
+    <!-- Shell commands help -->
+    <string name="shell_help_title">Available Commands</string>
+    <string name="shell_help_description">Common shell commands available in the terminal</string>
+    <string name="shell_cmd_ls">ls - List directory contents</string>
+    <string name="shell_cmd_cd">cd - Change directory</string>
+    <string name="shell_cmd_pwd">pwd - Print working directory</string>
+    <string name="shell_cmd_cat">cat - Display file contents</string>
+    <string name="shell_cmd_echo">echo - Display text</string>
+    <string name="shell_cmd_grep">grep - Search text</string>
+    <string name="shell_cmd_find">find - Find files</string>
+    <string name="shell_cmd_ps">ps - List processes</string>
+    <string name="shell_cmd_top">top - Show processes</string>
+    <string name="shell_cmd_df">df - Disk usage</string>
+    <string name="shell_cmd_du">du - Directory usage</string>
+    <string name="shell_cmd_free">free - Memory usage</string>
+    <string name="shell_cmd_uptime">uptime - System uptime</string>
+    <string name="shell_cmd_whoami">whoami - Current user</string>
+    <string name="shell_cmd_id">id - User/group IDs</string>
+    <string name="shell_cmd_date">date - Current date/time</string>
+    <string name="shell_cmd_uname">uname - System info</string>
+    <string name="shell_cmd_ping">ping - Test connectivity</string>
+    <string name="shell_cmd_curl">curl - HTTP requests</string>
+    <string name="shell_cmd_wget">wget - Download files</string>
+    <string name="shell_cmd_git">git - Version control</string>
+    <string name="shell_cmd_adb">adb - Android Debug Bridge</string>
+    <string name="shell_cmd_pm">pm - Package manager</string>
+    <string name="shell_cmd_am">am - Activity manager</string>
+    <string name="shell_cmd_dumpsys">dumpsys - System info</string>
+    <string name="shell_cmd_logcat">logcat - System logs</string>
+    <string name="shell_cmd_getprop">getprop - System properties</string>
+    <string name="shell_cmd_setprop">setprop - Set system property</string>
+    <string name="shell_cmd_sqlite3">sqlite3 - SQLite database</string>
+    <string name="shell_cmd_awk">awk - Text processing</string>
+    <string name="shell_cmd_sed">sed - Stream editor</string>
+    <string name="shell_cmd_cut">cut - Cut columns</string>
+    <string name="shell_cmd_sort">sort - Sort lines</string>
+    <string name="shell_cmd_uniq">uniq - Unique lines</string>
+    <string name="shell_cmd_head">head - First lines</string>
+    <string name="shell_cmd_tail">tail - Last lines</string>
+    <string name="shell_cmd_wc">wc - Word/line/char count</string>
+    <string name="shell_cmd_which">which - Locate command</string>
+    <string name="shell_cmd_whereis">whereis - Locate binary</string>
+    <string name="shell_cmd_man">man - Manual pages</string>
+    <string name="shell_cmd_info">info - Info pages</string>
+    <string name="shell_cmd_help">help - Built-in help</string>
+    <string name="shell_cmd_history">history - Command history</string>
+    <string name="shell_cmd_alias">alias - Create alias</string>
+    <string name="shell_cmd_unalias">unalias - Remove alias</string>
+    <string name="shell_cmd_export">export - Set environment variable</string>
+    <string name="shell_cmd_source">source - Execute script</string>
+    <string name="shell_cmd_cd_dot">. - Current directory</string>
+    <string name="shell_cmd_pushd">pushd - Push directory</string>
+    <string name="shell_cmd_popd">popd - Pop directory</string>
+    <string name="shell_cmd_dirs">dirs - Directory stack</string>
+    <string name="shell_cmd_jobs">jobs - Background jobs</string>
+    <string name="shell_cmd_fg">fg - Foreground job</string>
+    <string name="shell_cmd_bg">bg - Background job</string>
+    <string name="shell_cmd_kill">kill - Terminate process</string>
+    <string name="shell_cmd_killall">killall - Kill by name</string>
+    <string name="shell_cmd_pkill">pkill - Kill by pattern</string>
+    <string name="shell_cmd_pgrep">pgrep - Find process</string>
+    <string name="shell_cmd_nohup">nohup - Immune to hangup</string>
+    <string name="shell_cmd_disown">disown - Remove from job table</string>
+    <string name="shell_cmd_wait">wait - Wait for jobs</string>
+    <string name="shell_cmd_sleep">sleep - Pause execution</string>
+    <string name="shell_cmd_read">read - Read input</string>
+    <string name="shell_cmd_printf">printf - Formatted output</string>
+    <string name="shell_cmd_test">test - Evaluate condition</string>
+
+    <!-- Default shell -->
+    <string name="default_shell">/system/bin/sh</string>
+    <string name="default_working_dir">/data/data/com.claudeshell/files/terminal</string>
+    <string name="default_timeout">30000</string>
+    <string name="default_history_size">1000</string>
+    <string name="default_font_size">14</string>
+    <string name="default_theme">dark</string>
+    <string name="default_cursor_style">block</string>
+    <string name="default_scrollback">10000</string>
+
+    <!-- App info -->
+    <string name="app_version">1.0.0</string>
+    <string name="app_build_date">2026-12-13</string>
+    <string name="app_author">Claude Shell Team</string>
+    <string name="app_website">https://github.com/claudeshell</string>
+    <string name="app_email">support@claudeshell.app</string>
+    <!-- Main Fragment -->
+    <string name="welcome_message">Welcome to Claude Shell</string>
+    <string name="app_description">AI-powered terminal emulator with multi-session support</string>
+    <string name="new_terminal">New Terminal</string>
+    <string name="enter_command">Enter command…</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="add_config">Add Configuration</string>
+    <string name="edit_config">Edit Configuration</string>
+    <string name="active">Active</string>
+    <string name="appearance">Appearance</string>
+    <string name="terminal_settings">Terminal</string>
+    <string name="cursor_blink">Cursor Blink</string>
+    <string name="copy_on_select">Copy on Select</string>
+    <string name="home">Home</string>
+    <string name="sessions">Sessions</string>
+    <string name="terminal">Terminal</string>
+    <string name="name">Name</string>
+    <string name="base_url">Base URL</string>
+    <string name="api_key">API Key</string>
+    <string name="model">Model</string>
+</resources>

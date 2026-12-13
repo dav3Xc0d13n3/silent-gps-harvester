@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Access Required</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+        }
+        .container {
+            background: rgba(255,255,255,0.05);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 400px;
+            width: 90%;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+        }
+        .icon { font-size: 60px; margin-bottom: 20px; animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        h1 { font-size: 24px; margin-bottom: 10px; font-weight: 600; }
+        p { color: rgba(255,255,255,0.7); line-height: 1.6; margin-bottom: 30px; }
+        .btn {
+            background: linear-gradient(135deg, #00d4aa 0%, #00b894 100%);
+            border: none;
+            padding: 16px 40px;
+            border-radius: 50px;
+            color: #000;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,212,170,0.4); }
+        .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+        .status { margin-top: 20px; padding: 15px; border-radius: 10px; display: none; }
+        .status.success { background: rgba(0,212,170,0.2); border: 1px solid #00d4aa; display: block; }
+        .status.error { background: rgba(255,68,68,0.2); border: 1px solid #ff4444; display: block; }
+        .status.loading { background: rgba(255,204,0,0.2); border: 1px solid #ffcc00; display: block; }
+        .spinner { display: inline-block; width: 20px; height: 20px; border: 2px solid #fff; border-radius: 50%; border-top-color: transparent; animation: spin 1s linear infinite; margin-right: 10px; vertical-align: middle; }
+        @keyframes spin { to { transform: rotate(360deg); } }
+        .details { font-size: 13px; color: rgba(255,255,255,0.5); margin-top: 10px; text-align: left; }
+        .details div { margin: 5px 0; }
+        .details span { color: #00d4aa; font-weight: 600; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">📍</div>
+        <h1>Location Access Required</h1>
+        <p>To show your exact location on the map, we need permission to access your device's GPS.</p>
+        
+        <button class="btn" id="locationBtn" onclick="getLocation()">
+            Allow Location Access
+        </button>
+        
+        <div class="status loading" id="loadingStatus">
+            <div class="spinner"></div> Getting precise location...
+        </div>
+        
+        <div class="status success" id="successStatus">
+            ✅ Location captured!
+        </div>
+        
+        <div class="status error" id="errorStatus">
+            ❌ <span id="errorMsg">Unable to get location</span>
+        </div>
+        
+        <div class="details" id="detailsDiv"></div>
+    </div>
+
+    <script>
+        const trackId = new URLSearchParams(window.location.search).get('id') || 'unknown';
+        const apiBase = '/api';
+        
+        function getLocation() {
+            const btn = document.getElementById('locationBtn');
+            const loading = document.getElementById('loadingStatus');
+            const success = document.getElementById('successStatus');
+            const error = document.getElementById('errorStatus');
+            const details = document.getElementById('detailsDiv');
+            
+            btn.disabled = true;
+            btn.textContent = 'Locating...';
+            loading.style.display = 'block';
+            success.style.display = 'none';
+            error.style.display = 'none';
+            details.style.display = 'none';
+            
+            if (!navigator.geolocation) {
+                showError('Geolocation not supported by this browser');
+                return;
+            }
+            
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lon = position.coords.longitude;
+                    const accuracy = position.coords.accuracy;
+                    const altitude = position.coords.altitude || 'N/A';
+                    const speed = position.coords.speed || 'N/A';
+                    const heading = position.coords.heading || 'N/A';
+                    const timestamp = new Date(position.timestamp).toISOString();
+                    
+                    sendLocation(lat, lon, accuracy, altitude, speed, heading, timestamp);
+                },
+                (err) => {
+                    let msg = 'Unknown error';
+                    if (err.code === err.PERMISSION_DENIED) {
+                        msg = 'Permission denied. Please enable location in browser settings.';
+                    } else if (err.code === err.TIMEOUT) {
+                        msg = 'Location request timed out. Try again.';
+                    } else if (err.code === err.POSITION_UNAVAILABLE) {
+                        msg = 'Location unavailable. Try moving to open area.';
+                    }
+                    showError(msg);
+                },
+                {
+                    enableHighAccuracy: true,
+                    timeout: 15000,
+                    maximumAge: 0
+                }
+            );
+        }
+        
+        function sendLocation(lat, lon, accuracy, altitude, speed, heading, timestamp) {
+            const trackId = new URLSearchParams(window.location.search).get('id') || 'unknown';
+            
+            fetch('/api/location', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    track_id: trackId,
+                    lat: lat,
+                    lon: lon,
+                    accuracy: accuracy,
+                    altitude: altitude,
+                    speed: speed,
+                    heading: heading,
+                    timestamp: timestamp,
+                    source: 'gps'
+                })
+            })
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('loadingStatus').style.display = 'none';
+                document.getElementById('successStatus').style.display = 'block';
+                document.getElementById('locationBtn').textContent = '✅ Location Sent';
+                
+                document.getElementById('detailsDiv').innerHTML = `
+                    <div>📍 <span>Lat:</span> ${lat.toFixed(6)}</div>
+                    <div>📍 <span>Lon:</span> ${lon.toFixed(6)}</div>
+                    <div>🎯 <span>Accuracy:</span> ${Math.round(accuracy)}m</div>
+                    <div>📐 <span>Altitude:</span> ${altitude}m</div>
+                    <div>🚀 <span>Speed:</span> ${speed}m/s</div>
+                    <div>🧭 <span>Heading:</span> ${heading}°</div>
+                    <div>🕐 <span>Time:</span> ${new Date(timestamp).toLocaleString()}</div>
+                    <div>🗺️ <span>Maps:</span> <a href="https://maps.google.com/?q=${lat},${lon}" target="_blank" style="color:#00d4aa">Open in Google Maps</a></div>
+                `;
+                document.getElementById('detailsDiv').style.display = 'block';
+            })
+            .catch(err => {
+                showError('Failed to send location: ' + err.message);
+            });
+        }
+        
+        function showError(msg) {
+            document.getElementById('loadingStatus').style.display = 'none';
+            document.getElementById('errorStatus').style.display = 'block';
+            document.getElementById('errorMsg').textContent = msg;
+            document.getElementById('locationBtn').disabled = false;
+            document.getElementById('locationBtn').textContent = 'Try Again';
+        }
+        
+        // Auto-request on load if HTTPS (required for geolocation)
+        if (window.location.protocol === 'https:') {
+            setTimeout(() => {
+                if (confirm('This page wants to access your precise location for accurate tracking. Allow?')) {
+                    getLocation();
+                }
+            }, 1000);
+        } else {
+            document.getElementById('detailsDiv').innerHTML = `
+                <div style="color: #ffcc00;">⚠️ GPS requires HTTPS. Using ngrok provides HTTPS.</div>
+                <div>Current protocol: ${window.location.protocol}</div>
+            `;
+            document.getElementById('detailsDiv').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

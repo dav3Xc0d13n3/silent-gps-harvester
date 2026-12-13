@@ -1,0 +1,21 @@
+buildscript {
+    ext {
+        agpVersion = '8.3.0'
+        kotlinVersion = '1.9.20'
+        googleServicesVersion = '4.4.1'
+    }
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath "com.android.tools.build:gradle:$agpVersion"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion"
+        classpath "com.google.gms:google-services:$googleServicesVersion"
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#00D4AA</color>
+    <color name="primary_variant">#00B894</color>
+    <color name="primary_light">#4DFFD1</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="primary_container">#004D40</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#A7F3D0</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#64FFDA</color>
+    <color name="secondary_variant">#1DE9B6</color>
+    <color name="secondary_light">#A7FFEB</color>
+    <color name="secondary_dark">#00BFA5</color>
+    <color name="secondary_container">#006064</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_secondary_container">#A7FFEB</color>
+
+    <!-- Tertiary Colors -->
+    <color name="tertiary">#FFFFD54F</color>
+    <color name="tertiary_variant">#FFF176</color>
+    <color name="tertiary_light">#FFF9C4</color>
+    <color name="tertiary_dark">#F9A825</color>
+    <color name="tertiary_container">#FFF9C4</color>
+    <color name="on_tertiary">#000000</color>
+    <color name="on_tertiary_container">#000000</color>
+
+    <!-- Error Colors -->
+    <color name="error">#CF6679</color>
+    <color name="error_variant">#EF5350</color>
+    <color name="error_light">#EF9A9A</color>
+    <color name="error_dark">#C62828</color>
+    <color name="error_container">#93000A</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_error_container">#FFDAD6</color>
+
+    <!-- Background Colors -->
+    <color name="background">#121212</color>
+    <color name="on_background">#E1E1E1</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="on_surface">#E1E1E1</color>
+    <color name="surface_variant">#2C2C2C</color>
+    <color name="on_surface_variant">#B0B0B0</color>
+    <color name="surface_container_highest">#2C2C2C</color>
+    <color name="surface_container_high">#242424</color>
+    <color name="surface_container">#1E1E1E</color>
+    <color name="surface_container_low">#1A1A1A</color>
+    <color name="surface_container_lowest">#121212</color>
+    <color name="surface_bright">#2C2C2C</color>
+    <color name="surface_dim">#121212</color>
+    <color name="inverse_surface">#E1E1E1</color>
+    <color name="inverse_on_surface">#1E1E1E</color>
+
+    <!-- Outline Colors -->
+    <color name="outline">#505050</color>
+    <color name="outline_variant">#383838</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_disabled">#616161</color>
+    <color name="text_hint">#757575</color>
+    <color name="text_link">#64FFDA</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="success_light">#81C784</color>
+    <color name="success_dark">#2E7D32</color>
+    <color name="success_container">#1B5E20</color>
+    <color name="on_success">#FFFFFF</color>
+    <color name="on_success_container">#C8E6C9</color>
+
+    <color name="warning">#FFB300</color>
+    <color name="warning_light">#FFD54F</color>
+    <color name="warning_dark">#F57F17</color>
+    <color name="warning_container">#FFF8E1</color>
+    <color name="on_warning">#000000</color>
+    <color name="on_warning_container">#000000</color>
+
+    <color name="info">#2196F3</color>
+    <color name="info_light">#64B5F6</color>
+    <color name="info_dark">#1565C0</color>
+    <color name="info_container">#E3F2FD</color>
+    <color name="on_info">#FFFFFF</color>
+    <color name="on_info_container">#000000</color>
+
+    <!-- System Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black_50">#80000000</color>
+    <color name="black_30">#4D000000</color>
+    <color name="black_10">#1A000000</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+
+    <!-- Terminal Colors -->
+    <color name="terminal_bg">#1A1A2E</color>
+    <color name="terminal_fg">#E0E0E0</color>
+    <color name="terminal_cursor">#00D4AA</color>
+    <color name="terminal_selection">#00D4AA40</color>
+    <color name="terminal_ansi_black">#1D1F21</color>
+    <color name="terminal_ansi_red">#CC342B</color>
+    <color name="terminal_ansi_green">#198844</color>
+    <color name="terminal_ansi_yellow">#FBA922</color>
+    <color name="terminal_ansi_blue">#3971ED</color>
+    <color name="terminal_ansi_magenta">#A36AC7</color>
+    <color name="terminal_ansi_cyan">#1AA5C6</color>
+    <color name="terminal_ansi_white">#C5C8C6</color>
+    <color name="terminal_ansi_bright_black">#666666</color>
+    <color name="terminal_ansi_bright_red">#F2777A</color>
+    <color name="terminal_ansi_bright_green">#99CC99</color>
+    <color name="terminal_ansi_bright_yellow">#FFCC66</color>
+    <color name="terminal_ansi_bright_blue">#6699CC</color>
+    <color name="terminal_ansi_bright_magenta">#CC99CC</color>
+    <color name="terminal_ansi_bright_cyan">#66CCCC</color>
+    <color name="terminal_ansi_bright_white">#FFFFFF</color>
+
+    <!-- Status Bar / Navigation Bar -->
+    <color name="status_bar">#121212</color>
+    <color name="navigation_bar">#121212</color>
+
+    <!-- Shadows -->
+    <color name="shadow">#1A000000</color>
+    <color name="scrim">#60000000</color>
+    <color name="shadow_ambient">#0A000000</color>
+    <color name="shadow_spot">#14000000</color>
+
+    <!-- Divider -->
+    <color name="divider">#383838</color>
+
+    <!-- Selection -->
+    <color name="selection_handle">#00D4AA</color>
+    <color name="selection_background">#00D4AA40</color>
+
+    <!-- Focus -->
+    <color name="focused">#00D4AA</color>
+
+    <!-- Ripple -->
+    <color name="ripple">#00D4AA40</color>
+
+    <!-- Input Fields -->
+    <color name="input_bg">#2C2C2C</color>
+    <color name="input_fg">#FFFFFF</color>
+    <color name="input_hint">#757575</color>
+    <color name="input_border">#383838</color>
+    <color name="input_border_focused">#00D4AA</color>
+    <color name="input_border_error">#CF6679</color>
+
+    <!-- Buttons -->
+    <color name="btn_primary_bg">#00D4AA</color>
+    <color name="btn_primary_text">#000000</color>
+    <color name="btn_secondary_bg">#2C2C2C</color>
+    <color name="btn_secondary_text">#E1E1E1</color>
+    <color name="btn_outline_bg">@android:color/transparent</color>
+    <color name="btn_outline_text">#00D4AA</color>
+    <color name="btn_outline_border">#00D4AA</color>
+    <color name="btn_text_bg">@android:color/transparent</color>
+    <color name="btn_text_text">#00D4AA</color>
+    <color name="btn_disabled_bg">#2C2C2C</color>
+    <color name="btn_disabled_text">#616161</color>
+
+    <!-- Cards -->
+    <color name="card_bg">#1E1E1E</color>
+    <color name="card_elevation_shadow">#1A000000</color>
+
+    <!-- Chips -->
+    <color name="chip_bg">#2C2C2C</color>
+    <color name="chip_text">#E1E1E1</color>
+    <color name="chip_selected_bg">#00D4AA</color>
+    <color name="chip_selected_text">#000000</color>
+
+    <!-- Chips/Chips -->
+    <color name="chip_bg_selected">#00D4AA</color>
+    <color name="chip_text_selected">#000000</color>
+
+    <!-- Tooltips -->
+    <color name="tooltip_bg">#1E1E1E</color>
+    <color name="tooltip_text">#FFFFFF</color>
+
+    <!-- Snackbar -->
+    <color name="snackbar_bg">#1E1E1E</color>
+    <color name="snackbar_text">#FFFFFF</color>
+    <color name="snackbar_action">#00D4AA</color>
+
+    <!-- Bottom Sheet -->
+    <color name="bottom_sheet_bg">#1E1E1E</color>
+
+    <!-- Modal Bottom Sheet -->
+    <color name="modal_bottom_sheet_bg">#1E1E1E</color>
+
+    <!-- Dialog -->
+    <color name="dialog_bg">#1E1E1E</color>
+    <color name="dialog_title">#FFFFFF</color>
+    <color name="dialog_message">#B0B0B0</color>
+
+    <!-- Menu -->
+    <color name="menu_bg">#1E1E1E</color>
+    <color name="menu_item_bg">@android:color/transparent</color>
+    <color name="menu_item_text">#FFFFFF</color>
+    <color name="menu_divider">#383838</color>
+
+    <!-- Progress -->
+    <color name="progress_primary">#00D4AA</color>
+    <color name="progress_secondary">#2C2C2C</color>
+
+    <!-- Switch -->
+    <color name="switch_thumb_on">#00D4AA</color>
+    <color name="switch_thumb_off">#616161</color>
+    <color name="switch_track_on">#00D4AA40</color>
+    <color name="switch_track_off">#383838</color>
+
+    <!-- Checkbox/Radio -->
+    <color name="checkbox_on">#00D4AA</color>
+    <color name="checkbox_off">#616161</color>
+
+    <!-- Slider -->
+    <color name="slider_active">#00D4AA</color>
+    <color name="slider_inactive">#383838</color>
+
+    <!-- Tab Layout -->
+    <color name="tab_indicator">#00D4AA</color>
+    <color name="tab_selected_text">#00D4AA</color>
+    <color name="tab_unselected_text">#757575</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_bg">#1E1E1E</color>
+    <color name="bottom_nav_selected">#00D4AA</color>
+    <color name="bottom_nav_unselected">#757575</color>
+
+    <!-- App Bar -->
+    <color name="app_bar_bg">#1E1E1E</color>
+    <color name="app_bar_title">#FFFFFF</color>
+    <color name="app_bar_subtitle">#B0B0B0</color>
+    <color name="app_bar_icon">#FFFFFF</color>
+
+    <!-- FAB -->
+    <color name="fab_bg">#00D4AA</color>
+    <color name="fab_text">#000000</color>
+    <color name="fab_ripple">#00D4AA40</color>
+
+    <!-- Chip -->/
+    <color name="chip_bg_default">#2C2C2C</color>
+    <color name="chip_text_default">#E1E1E1</color>
+
+    <!-- Badge -->
+    <color name="badge_bg">#00D4AA</color>
+    <color name="badge_text">#000000</color>
+
+    <!-- Avatar -->
+    <color name="avatar_bg">#2C2C2C</color>
+    <color name="avatar_text">#FFFFFF</color>
+
+    <!-- List/RecyclerView -->
+    <color name="list_divider">#383838</color>
+    <color name="list_item_bg">@android:color/transparent</color>
+    <color name="list_item_pressed">#00D4AA20</color>
+    <color name="list_item_selected">#00D4AA30</color>
+    <color name="list_item_activated">#00D4AA40</color>
+
+    <!-- Search -->
+    <color name="search_bg">#2C2C2C</color>
+    <color name="search_icon">#757575</color>
+    <color name="search_text">#FFFFFF</color>
+    <color name="search_hint">#757575</color>
+
+    <!-- Floating Label -->
+    <color name="floating_label">#00D4AA</color>
+    <color name="floating_label_focused">#00D4AA</color>
+    <color name="floating_label_unfocused">#757575</color>
+    <color name="floating_label_error">#CF6679</color>
+
+    <!-- Error Message -->
+    <color name="error_text">#CF6679</color>
+    <color name="helper_text">#757575</color>
+
+    <!-- Character Counter -->
+    <color name="counter_text">#757575</color>
+    <color name="counter_overflow_text">#CF6679</color>
+
+    <!-- Navigation Drawer -->
+    <color name="nav_drawer_bg">#1E1E1E</color>
+    <color name="nav_drawer_item_bg">@android:color/transparent</color>
+    <color name="nav_drawer_item_text">#FFFFFF</color>
+    <color name="nav_drawer_item_icon">#FFFFFF</color>
+    <color name="nav_drawer_divider">#383838</color>
+    <color name="nav_drawer_header_bg">#121212</color>
+    <color name="nav_drawer_header_text">#FFFFFF</color>
+    <color name="nav_drawer_header_subtitle">#B0B0B0</color>
+
+    <!-- Settings -->
+    <string name="settings_category_general">General</string>
+    <string name="settings_category_appearance">Appearance</string>
+    <string name="settings_category_terminal">Terminal</string>
+    <string name="settings_category_api">API Configuration</string>
+    <string name="settings_category_security">Security</string>
+    <string name="settings_category_advanced">Advanced</string>
+    <string name="settings_category_about">About</string>
+
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System Default</string>
+    <string name="settings_font_size">Font Size</string>
+    <string name="settings_font_family">Font Family</string>
+    <string name="settings_cursor_style">Cursor Style</string>
+    <string name="settings_cursor_blink">Cursor Blink</string>
+    <string name="settings_scrollback">Scrollback Lines</string>
+    <string name="settings_bell">Bell Sound</string>
+    <string name="settings_copy_on_select">Copy on Select</string>
+    <string name="settings_right_click_paste">Right Click Paste</string>
+
+    <string name="settings_shell">Default Shell</string>
+    <string name="settings_working_dir">Working Directory</string>
+    <string name="settings_timeout">Command Timeout (ms)</string>
+    <string name="settings_history_size">History Size</string>
+
+    <string name="settings_biometric">Biometric Authentication</string>
+    <string name="settings_auto_lock">Auto-lock Timeout</string>
+    <string name="settings_require_auth">Require Auth for Sensitive Actions</string>
+    <string name="settings_encryption">Encryption</string>
+    <string name="settings_key_rotation">Key Rotation</string>
+    <string name="settings_wipe_data">Wipe All Data</string>
+
+    <string name="settings_mpesa_paybill">M-Pesa Paybill</string>
+    <string name="settings_mpesa_consumer_key">Consumer Key</string>
+    <string name="settings_mpesa_consumer_secret">Consumer Secret</string>
+    <string name="settings_mpesa_passkey">Passkey</string>
+    <string name="settings_mpesa_shortcode">Shortcode</string>
+    <string name="settings_mpesa_callback_url">Callback URL</string>
+    <string name="settings_mpesa_test_mode">Test Mode</string>
+
+    <string name="settings_about_version">Version</string>
+    <string name="settings_about_build">Build</string>
+    <string name="settings_about_licenses">Open Source Licenses</string>
+    <string name="settings_about_privacy">Privacy Policy</string>
+    <string name="settings_about_terms">Terms of Service</string>
+    <string name="settings_about_github">View on GitHub</string>
+    <string name="settings_about_report_issue">Report Issue</string>
+
+    <string name="settings_export_config">Export Configuration</string>
+    <string name="settings_import_config">Import Configuration</string>
+    <string name="settings_reset">Reset to Defaults</string>
+    <string name="settings_reset_confirm">Reset all settings to defaults?</string>
+</resources>
